@@ -114,7 +114,7 @@ export default function Home({state,setState,cart,setCart}) {
       </div>
 
       <div className='heroheader'>
-        <Hero/>
+        {search ==="" && <Hero/>}
       </div>
       
       <div className='main-container'>

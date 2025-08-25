@@ -7,7 +7,6 @@ export default function Cart({ cart, setCart ,setOrder}) {
     const navigate =useNavigate()
 
 
-
 function orderClick(e){
     console.log(e.target.value)
   const ordersid=Number(e.target.value)

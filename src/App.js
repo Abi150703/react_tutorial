@@ -22,6 +22,7 @@ function App() {
     navigate("/Cart")
    }
 
+
   return (
      <>
      <div className='navigate-button'>

@@ -18,7 +18,7 @@
  background-color: pink;
 }*/
 
-li{
+.container li{
   display: flex;
   align-items: center;
   justify-content: center;
