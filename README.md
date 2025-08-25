@@ -1,4 +1,4 @@
-DEMO LiNK: https://reacttutorialminiproject.netlify.app/
+DEMO LINK: https://reacttutorialminiproject.netlify.app/
 
 # Getting Started with Create React App
 
